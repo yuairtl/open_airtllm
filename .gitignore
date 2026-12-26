@@ -1,0 +1,46 @@
+# Vivado build & run directories
+vivado/*.runs/
+vivado/*.cache/
+vivado/*.hw/
+vivado/*.ip_user_files/
+vivado/*.sim/
+vivado/*.str/
+vivado/*.hbs/
+vivado/.Xil/
+
+# Vivado & FPGA build artifacts
+*.jou
+*.log
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.xsa
+*.pb
+*.wdb
+*.vcd
+*.fst
+*.str
+
+# C / C++ / Verilator / Python build outputs
+build/
+obj_dir/
+stage/
+vectors/
+packed_*/
+models/
+__pycache__/
+*.py[cod]
+*.o
+*.a
+*.so
+*.elf
+
+# Airtl local workspace metadata
+.airtl/
+airtldata/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~

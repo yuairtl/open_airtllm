@@ -1,0 +1,22 @@
+[Unit]
+Description=AirTLLM v3 LFM2.5-8B-A1B FPGA Inference Server (F002 Local eMMC)
+After=local-fs.target network.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/data/airtllm_v3
+Environment=PYTHONPATH=/data/chat/py312
+Environment=LD_LIBRARY_PATH=/data/chat/py312/lib
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/data/airtllm_v3/bin/boot_and_serve.sh
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=15
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
